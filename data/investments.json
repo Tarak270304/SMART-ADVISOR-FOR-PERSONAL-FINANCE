@@ -1,0 +1,198 @@
+{
+  "low": [
+    {
+      "name": "PPF",
+      "return": "7.1%",
+      "lock_in": "15 yrs",
+      "min_age": 18,
+      "max_age": 50,
+      "pros": ["Safe, government-backed", "Tax benefits", "Decent long-term return"],
+      "cons": ["15-year lock-in", "Low liquidity"],
+      "link": "https://www.nsiindia.gov.in/(S(ulcvme55kd025duwtxdh24ai))/InternalPage.aspx?Id_Pk=55&utm_source=chatgpt.com"
+    },
+    {
+      "name": "FD (Fixed Deposit)",
+      "return": "6.5%",
+      "lock_in": "1-5 yrs",
+      "min_age": 18,
+      "max_age": 99,
+      "pros": ["Capital protection", "Fixed returns", "Easy to open"],
+      "cons": ["Returns barely beat inflation", "Penalty on early withdrawal"],
+      "link": "https://www.rbi.org.in/commonman/English/Scripts/Notification.aspx?Id=82&utm_source=chatgpt.com"
+    },
+    {
+      "name": "EPF (Employees Provident Fund)",
+      "return": "8.1%",
+      "lock_in": "Till retirement",
+      "min_age": 21,
+      "max_age": 60,
+      "pros": ["Employer contribution", "Tax benefits", "Safe & long-term"],
+      "cons": ["Locked till retirement", "Limited control"],
+      "link":"https://www.epfindia.gov.in/site_en/index.php"
+    },
+    {
+      "name": "NSC (National Savings Certificate)",
+      "return": "7.7%",
+      "lock_in": "5 yrs",
+      "min_age": 18,
+      "max_age": 60,
+      "pros": ["Guaranteed returns", "Tax benefit under 80C", "Safe for conservative investors"],
+      "cons": ["Locked for 5 years", "Not inflation-adjusted"],
+      "link":"https://www.nsiindia.gov.in/(S(yvbxrrjog114xizvashof345))/InternalPage.aspx?Id_Pk=90&utm_source=chatgpt.com"
+    },
+    {
+      "name": "POMIS (Post Office Monthly Income Scheme)",
+      "return": "7.4%",
+      "lock_in": "5 yrs",
+      "min_age": 30,
+      "max_age": 70,
+      "pros": ["Monthly income", "Low risk", "Government-backed"],
+      "cons": ["Returns are taxable", "No tax benefits"],
+      "link":"https://www.myscheme.gov.in/schemes/pomis?utm_source=chatgpt.com"
+    },
+    {
+      "name": "Recurring Deposit (RD)",
+      "return": "5.5% - 6.7%",
+      "lock_in": "1-3 yrs",
+      "min_age": 18,
+      "max_age": 70,
+      "pros": ["Disciplined saving", "Safe & fixed returns", "Short lock-in"],
+      "cons": ["Lower return", "Taxable interest"],
+      "link":"https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=1066&utm_source=chatgpt.com"
+    }
+  ],
+  "moderate": [
+    {
+      "name": "Mutual Funds",
+      "return": "10-12%",
+      "lock_in": "No lock",
+      "min_age": 21,
+      "max_age": 60,
+      "pros": ["Professionally managed", "Diversified", "Potentially higher returns"],
+      "cons": ["Market risk", "Management fees"],
+      "tickers": ["VFIAX", "FXAIX", "SWPPX"],
+      "link":"https://www.amfiindia.com/?utm_source=chatgpt.com"
+    },
+    {
+      "name": "SIP (Systematic Investment Plan)",
+      "return": "8-14%",
+      "lock_in": "Flexible",
+      "min_age": 21,
+      "max_age": 55,
+      "pros": ["Disciplined investing", "Cost averaging", "Flexible"],
+      "cons": ["Returns vary", "Long horizon needed"],
+      "tickers": ["VOO", "IVV", "SPY"],
+      "link":"https://www.amfiindia.com/investor-corner/investor-center/systematic-investment-plan.html?utm_source=chatgpt.com"
+    },
+    {
+      "name": "NPS (National Pension Scheme)",
+      "return": "9-11%",
+      "lock_in": "Till 60",
+      "min_age": 18,
+      "max_age": 55,
+      "pros": ["Tax benefits", "Low cost", "Government-backed"],
+      "cons": ["Locked till 60", "Limited equity exposure"],
+      "link":"https://www.npscra.nsdl.co.in/"
+    },
+    {
+      "name": "REITs (Real Estate Investment Trusts)",
+      "return": "6-10%",
+      "lock_in": "3-5 yrs",
+      "min_age": 25,
+      "max_age": 60,
+      "pros": ["Real estate exposure", "Regular income", "Moderate liquidity"],
+      "cons": ["Market dependent", "Dividend taxation"],
+      "tickers": ["O", "SPG", "VNQ"],
+      "link":"https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3"
+    },
+    {
+      "name": "Gold ETFs",
+      "return": "7-10%",
+      "lock_in": "Flexible",
+      "min_age": 21,
+      "max_age": 60,
+      "pros": ["Hedge against inflation", "High liquidity", "Digital storage"],
+      "cons": ["No physical asset", "Subject to market risk"],
+      "tickers": ["GLD", "IAU", "SGOL"],
+      "link":"https://www.nseindia.com/products-services/etfs-gold"
+    },
+    {
+      "name": "Balanced Mutual Funds",
+      "return": "9-11%",
+      "lock_in": "3 yrs+",
+      "min_age": 25,
+      "max_age": 55,
+      "pros": ["Mix of equity & debt", "Reduced volatility", "Suitable for moderate risk"],
+      "cons": ["Moderate returns", "Still carries market risk"],
+      "tickers": ["VBIAX", "BAICX", "FBALX"],
+      "link":"https://groww.in/mutual-funds/hybrid-funds/balanced-funds"
+    }
+  ],
+  "high": [
+    {
+      "name": "Stocks",
+      "return": "15%+",
+      "lock_in": "No lock",
+      "min_age": 21,
+      "max_age": 55,
+      "pros": ["High return potential", "Liquidity", "Ownership in companies"],
+      "cons": ["Volatility", "Requires market knowledge"],
+      "tickers": ["AAPL", "MSFT", "GOOG"],
+      "link":"https://www.nseindia.com/"
+    },
+    {
+      "name": "Crypto",
+      "return": "Highly volatile",
+      "lock_in": "No lock",
+      "min_age": 21,
+      "max_age": 35,
+      "pros": ["High upside potential", "Decentralized", "Global market"],
+      "cons": ["Highly volatile", "Regulatory uncertainty"],
+      "tickers": ["BTC-USD", "ETH-USD", "SOL-USD"],
+      "link":"https://www.coindesk.com/"
+    },
+    {
+      "name": "Forex Trading",
+      "return": "High risk",
+      "lock_in": "No lock",
+      "min_age": 21,
+      "max_age": 50,
+      "pros": ["High liquidity", "Global exposure", "24x5 market"],
+      "cons": ["Complex", "High leverage risk"],
+      "tickers": ["EURUSD=X", "USDJPY=X", "USDINR=X"],
+      "link":"https://www.investopedia.com/terms/f/forex.asp"
+    },
+    {
+      "name": "Derivatives",
+      "return": "Extremely volatile",
+      "lock_in": "No lock",
+      "min_age": 25,
+      "max_age": 45,
+      "pros": ["High return opportunity", "Hedging tool", "Flexible strategies"],
+      "cons": ["Very high risk", "Complex instruments"],
+      "tickers": ["^VIX", "SPY", "QQQ"],
+      "link":"https://www.investopedia.com/terms/d/derivative.asp#:~:text=Derivatives%20are%20financial%20contracts%2C%20set,the%20prices%20of%20underlying%20assets."
+    },
+    {
+      "name": "Startup Investment (Angel/Equity)",
+      "return": "High potential, high risk",
+      "lock_in": "3-5 yrs",
+      "min_age": 28,
+      "max_age": 50,
+      "pros": ["High returns", "Early access to innovations"],
+      "cons": ["Illiquid", "High chance of failure"],
+      "link":"https://wellfound.com/"
+    },
+    {
+      "name": "Thematic Funds",
+      "return": "12-18% (sector based)",
+      "lock_in": "3 yrs",
+      "min_age": 22,
+      "max_age": 45,
+      "pros": ["Sector-specific growth", "Potential high returns"],
+      "cons": ["Higher risk", "Less diversified"],
+      "tickers": ["XLK", "ICLN", "ARKK"],
+      "link":"https://www.amfiindia.com/investor-corner/knowledge-center/SEBI-categorization-of-mutual-fund-schemes.html?utm_source=chatgpt.com"
+    }
+  ]
+}

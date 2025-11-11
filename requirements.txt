@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+
+streamlit
+pandas
+matplotlib
+requests
+openai>=1.0.0
+fpdf2
+
